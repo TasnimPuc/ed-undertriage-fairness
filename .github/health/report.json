@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/ed-undertriage-fairness",
     "url": "https://github.com/TasnimPuc/ed-undertriage-fairness",
-    "generated": "2026-11-27T11:51Z",
+    "generated": "2026-11-30T04:43Z",
     "window_days": 90,
     "description": "Detecting ED under-triage from triage vitals + chief-complaint text (GPU XGBoost, AUROC 0.91 vs 0.81 for ESI) with an age/sex/insurance/race fairness audit on MIMIC-IV-ED. Code only \u2014 no patient data.",
     "topics": [
@@ -21,10 +21,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-26T04:06:09Z",
-    "pushed": "2026-11-27T11:50:21Z",
-    "days_since_push": 0.0,
-    "commits_window": 4,
-    "commits_year": 4,
+    "pushed": "2026-11-27T11:51:11Z",
+    "days_since_push": 2.7,
+    "commits_window": 5,
+    "commits_year": 5,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -55,8 +55,8 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 3,
-    "ci_success_rate": 0.0,
+    "ci_runs": 5,
+    "ci_success_rate": 0.2,
     "releases": 0,
     "last_release": null,
     "days_since_release": null,
@@ -64,11 +64,11 @@
     "api_calls": 21
   },
   "health": {
-    "score": 46,
+    "score": 48,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 18.4,
+        "score": 19.0,
         "max": 25
       },
       "community": {
@@ -80,7 +80,7 @@
         "max": 20
       },
       "ci": {
-        "score": 6.0,
+        "score": 7.2,
         "max": 15
       },
       "releases": {
@@ -95,7 +95,7 @@
     "findings": [
       {
         "severity": "medium",
-        "text": "CI success rate on default branch only 0%."
+        "text": "CI success rate on default branch only 20%."
       },
       {
         "severity": "low",
